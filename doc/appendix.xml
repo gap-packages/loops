@@ -1,0 +1,170 @@
+<!-- APPENDIX: Files -->
+
+<Appendix Label="Apx:Files"> <Heading>Files</Heading>
+
+Below is a list of all relevant files forming the &LOOPS; package. Some technical files are not included. A typical user will not need to know any of this information. All paths are relative to the <File>pkg/loops</File> folder.
+<Br/><Br/><File>README</File> (installation and usage instructions)
+<Br/><File>init.g</File> (declarations)
+<Br/><File>PackageInfo.g</File> (loading info for GAP 4.4)
+<Br/><File>read.g</File> (implementations)
+<Br/><File>data/automorphic.tbl</File> (library of automorphic loops)
+<Br/><File>data/automorphic/*.*</File> (addition files for the library of automorphic loops)
+<Br/><File>data/cc.tbl</File> (library of conjugacy closed loops)
+<Br/><File>data/code.tbl</File> (library of code loops)
+<Br/><File>data/interesting.tbl</File> (library of interesting loops)
+<Br/><File>data/itp_small.tbl</File> (library of small loops up to isotopism)
+<Br/><File>data/leftbol.tbl</File> (library of left Bol loops)
+<Br/><File>data/moufang.tbl</File> (library of Moufang loops)
+<Br/><File>data/nilpotent.tbl</File> (library of small nilpotent loops)
+<Br/><File>data/rcc.tbl</File> (library of right conjugacy closed loops)
+<Br/><File>data/rcc/*.*</File> (additional files for the library of right conjugacy closed loops)
+<Br/><File>data/paige.tbl</File> (library of Paige loops)
+<Br/><File>data/small.tbl</File> (library of small loops)
+<Br/><File>data/steiner.tbl</File> (library of Steiner loops)
+<Br/><File>doc/*.*</File> (all documentation files)
+<Br/><File>doc/loops.xml</File> (the main documentation file for GAPDoc)
+<Br/><File>doc/loops.bib</File> (the main bibliography file for documentation)
+<Br/><File>gap/bol_core_methods.gd .gi</File> (core methods for Bol loops)
+<Br/><File>gap/classes.gd .gi</File> (properties of quasigroups and loops)
+<Br/><File>gap/convert.gd .gi</File> (methods for data conversion and compression)
+<Br/><File>gap/core_methods.gd .gi</File> (core methods for quasigroups and loops)
+<Br/><File>gap/elements.gd .gi</File> (elements and basic arithmetic operations)
+<Br/><File>gap/examples.gd .gi</File> (methods for libraries of loops)
+<Br/><File>gap/extensions.gd .gi</File> (methods for extensions of loops)
+<Br/><File>gap/iso.gd .gi</File> (methods for isomorphisms and isotopisms of loops)
+<Br/><File>gap/memory.gd .gi</File> (memory management)
+<Br/><File>gap/mlt_search.gd .gi</File> (realizing groups as multiplication groups of loops)
+<Br/><File>gap/moufang_modifications.gd .gi</File> (methods for Moufang modifications)
+<Br/><File>gap/moufang_triality.gd .gi</File> (methods for triality of Moufang loops)
+<Br/><File>gap/quasigroups.gd .gi</File> (representing, creating and displaying quasigroups)
+<Br/><File>gap/random.gd .gi</File> (random quasigroups and loops)
+<Br/><File>tst/bol.tst</File> (test file for Bol loops)
+<Br/><File>tst/core_methods.tst</File> (test file for core methods)
+<Br/><File>tst/iso.tst</File> (test file for isomorphisms and automorphisms)
+<Br/><File>tst/lib.tst</File> (test file for libraries of loops, except Moufang loops)
+<Br/><File>tst/nilpot.tst</File> (test file for nilpotency and triality)
+<Br/><File>tst/testall.g</File> (batch for all test files)
+
+</Appendix>
+
+<!-- APPENDIX: Filters -->
+
+<Appendix Label="Apx:Filters"> <Heading>Filters</Heading>
+
+Many implications among properties of loops are built directly into &LOOPS;. A sizeable portion of these properties are of trivial character or are based on definitions (e.g., alternative loops <M>=</M> left alternative loops <M>+</M> right alternative loops). The remaining implications are theorems.
+
+<P/>All filters of &LOOPS; are summarized below, using the <Package>GAP</Package> convention that the property on the left is implied by the property (properties) on the right.
+<Br/><Br/>
+<Code>( IsExtraLoop, IsAssociative and IsLoop )</Code>
+<Br/><Code>( IsExtraLoop, IsCodeLoop )</Code>
+<Br/><Code>( IsCCLoop, IsCodeLoop )</Code>
+<Br/><Code>( HasTwosidedInverses, IsPowerAssociative and IsLoop )</Code>
+<Br/><Code>( IsPowerAlternative, IsDiassociative )</Code>
+<Br/><Code>( IsFlexible, IsDiassociative )</Code>
+<Br/><Code>( HasAntiautomorphicInverseProperty, HasAutomorphicInverseProperty and IsCommutative )</Code>
+<Br/><Code>( HasAutomorphicInverseProperty, HasAntiautomorphicInverseProperty and IsCommutative )</Code>
+<Br/><Code>( HasLeftInverseProperty, HasInverseProperty )</Code>
+<Br/><Code>( HasRightInverseProperty, HasInverseProperty )</Code>
+<Br/><Code>( HasWeakInverseProperty, HasInverseProperty )</Code>
+<Br/><Code>( HasAntiautomorphicInverseProperty, HasInverseProperty )</Code>
+<Br/><Code>( HasTwosidedInverses, HasAntiautomorphicInverseProperty )</Code>
+<Br/><Code>( HasInverseProperty, HasLeftInverseProperty and IsCommutative )</Code>
+<Br/><Code>( HasInverseProperty, HasRightInverseProperty and IsCommutative )</Code>
+<Br/><Code>( HasInverseProperty, HasLeftInverseProperty and HasRightInverseProperty )</Code>
+<Br/><Code>( HasInverseProperty, HasLeftInverseProperty and HasWeakInverseProperty )</Code>
+<Br/><Code>( HasInverseProperty, HasRightInverseProperty and HasWeakInverseProperty )</Code>
+<Br/><Code>( HasInverseProperty, HasLeftInverseProperty and HasAntiautomorphicInverseProperty )</Code>
+<Br/><Code>( HasInverseProperty, HasRightInverseProperty and HasAntiautomorphicInverseProperty )</Code>
+<Br/><Code>( HasInverseProperty, HasWeakInverseProperty and HasAntiautomorphicInverseProperty )</Code>
+<Br/><Code>( HasTwosidedInverses, HasLeftInverseProperty )</Code>
+<Br/><Code>( HasTwosidedInverses, HasRightInverseProperty )</Code>
+<Br/><Code>( HasTwosidedInverses, IsFlexible and IsLoop )</Code>
+<Br/><Code>( IsMoufangLoop, IsExtraLoop )</Code>
+<Br/><Code>( IsCLoop, IsExtraLoop )</Code>
+<Br/><Code>( IsExtraLoop, IsMoufangLoop and IsLeftNuclearSquareLoop )</Code>
+<Br/><Code>( IsExtraLoop, IsMoufangLoop and IsMiddleNuclearSquareLoop )</Code>
+<Br/><Code>( IsExtraLoop, IsMoufangLoop and IsRightNuclearSquareLoop )</Code>
+<Br/><Code>( IsLeftBolLoop, IsMoufangLoop )</Code>
+<Br/><Code>( IsRightBolLoop, IsMoufangLoop )</Code>
+<Br/><Code>( IsDiassociative, IsMoufangLoop )</Code>
+<Br/><Code>( IsMoufangLoop, IsLeftBolLoop and IsRightBolLoop )</Code>
+<Br/><Code>( IsLCLoop, IsCLoop )</Code>
+<Br/><Code>( IsRCLoop, IsCLoop )</Code>
+<Br/><Code>( IsDiassociative, IsCLoop and IsFlexible)</Code>
+<Br/><Code>( IsCLoop, IsLCLoop and IsRCLoop )</Code>
+<Br/><Code>( IsRightBolLoop, IsLeftBolLoop and IsCommutative )</Code>
+<Br/><Code>( IsLeftPowerAlternative, IsLeftBolLoop )</Code>
+<Br/><Code>( IsLeftBolLoop, IsRightBolLoop and IsCommutative )</Code>
+<Br/><Code>( IsRightPowerAlternative, IsRightBolLoop )</Code>
+<Br/><Code>( IsLeftPowerAlternative, IsLCLoop )</Code>
+<Br/><Code>( IsLeftNuclearSquareLoop, IsLCLoop )</Code>
+<Br/><Code>( IsMiddleNuclearSquareLoop, IsLCLoop )</Code>
+<Br/><Code>( IsRCLoop, IsLCLoop and IsCommutative )</Code>
+<Br/><Code>( IsRightPowerAlternative, IsRCLoop )</Code>
+<Br/><Code>( IsRightNuclearSquareLoop, IsRCLoop )</Code>
+<Br/><Code>( IsMiddleNuclearSquareLoop, IsRCLoop )</Code>
+<Br/><Code>( IsLCLoop, IsRCLoop and IsCommutative )</Code>
+<Br/><Code>( IsRightNuclearSquareLoop, IsLeftNuclearSquareLoop and IsCommutative )</Code>
+<Br/><Code>( IsLeftNuclearSquareLoop, IsRightNuclearSquareLoop and IsCommutative )</Code>
+<Br/><Code>( IsLeftNuclearSquareLoop, IsNuclearSquareLoop )</Code>
+<Br/><Code>( IsRightNuclearSquareLoop, IsNuclearSquareLoop )</Code>
+<Br/><Code>( IsMiddleNuclearSquareLoop, IsNuclearSquareLoop )</Code>
+<Br/><Code>( IsNuclearSquareLoop, IsLeftNuclearSquareLoop and IsRightNuclearSquareLoop</Code>
+<Br/><Code> and IsMiddleNuclearSquareLoop )</Code>
+<Br/><Code>( IsFlexible, IsCommutative )</Code>
+<Br/><Code>( IsRightAlternative, IsLeftAlternative and IsCommutative )</Code>
+<Br/><Code>( IsLeftAlternative, IsRightAlternative and IsCommutative )</Code>
+<Br/><Code>( IsLeftAlternative, IsAlternative )</Code>
+<Br/><Code>( IsRightAlternative, IsAlternative )</Code>
+<Br/><Code>( IsAlternative, IsLeftAlternative and IsRightAlternative )</Code>
+<Br/><Code>( IsLeftAlternative, IsLeftPowerAlternative )</Code>
+<Br/><Code>( HasLeftInverseProperty, IsLeftPowerAlternative )</Code>
+<Br/><Code>( IsPowerAssociative, IsLeftPowerAlternative )</Code>
+<Br/><Code>( IsRightAlternative, IsRightPowerAlternative )</Code>
+<Br/><Code>( HasRightInverseProperty, IsRightPowerAlternative )</Code>
+<Br/><Code>( IsPowerAssociative, IsRightPowerAlternative )</Code>
+<Br/><Code>( IsLeftPowerAlternative, IsPowerAlternative )</Code>
+<Br/><Code>( IsRightPowerAlternative, IsPowerAlternative )</Code>
+<Br/><Code>( IsAssociative, IsLCCLoop and IsCommutative )</Code>
+<Br/><Code>( IsExtraLoop, IsLCCLoop and IsMoufangLoop )</Code>
+<Br/><Code>( IsAssociative, IsRCCLoop and IsCommutative )</Code>
+<Br/><Code>( IsExtraLoop, IsRCCLoop and IsMoufangLoop )</Code>
+<Br/><Code>( IsLCCLoop, IsCCLoop )</Code>
+<Br/><Code>( IsRCCLoop, IsCCLoop )</Code>
+<Br/><Code>( IsCCLoop, IsLCCLoop and IsRCCLoop )</Code>
+<Br/><Code>( IsOsbornLoop, IsMoufangLoop )</Code>
+<Br/><Code>( IsOsbornLoop, IsCCLoop )</Code>
+<Br/><Code>( HasAutomorphicInverseProperty, IsLeftBruckLoop )</Code>
+<Br/><Code>( IsLeftBolLoop, IsLeftBruckLoop )</Code>
+<Br/><Code>( IsRightBruckLoop, IsLeftBruckLoop and IsCommutative )</Code>
+<Br/><Code>( IsLeftBruckLoop, IsLeftBolLoop and HasAutomorphicInverseProperty )</Code>
+<Br/><Code>( HasAutomorphicInverseProperty, IsRightBruckLoop )</Code>
+<Br/><Code>( IsRightBolLoop, IsRightBruckLoop )</Code>
+<Br/><Code>( IsLeftBruckLoop, IsRightBruckLoop and IsCommutative )</Code>
+<Br/><Code>( IsRightBruckLoop, IsRightBolLoop and HasAutomorphicInverseProperty )</Code>
+<Br/><Code>( IsCommutative, IsSteinerLoop )</Code>
+<Br/><Code>( IsCLoop, IsSteinerLoop )</Code>
+<Br/><Code>( IsLeftAutomorphicLoop, IsAutomorphicLoop )</Code>
+<Br/><Code>( IsRightAutomorphicLoop, IsAutomorphicLoop )</Code>
+<Br/><Code>( IsMiddleAutomorphicLoop, IsAutomorphicLoop )</Code>
+<Br/><Code>( IsLeftAutomorphicLoop, IsRightAutomorphicLoop and HasAntiautomorphicInverseProperty )</Code>
+<Br/><Code>( IsRightAutomorphicLoop, IsLeftAutomorphicLoop and HasAntiautomorphicInverseProperty )</Code>
+<Br/><Code>( IsFlexible, IsMiddleAutomorphicLoop )</Code>
+<Br/><Code>( HasAntiautomorphicInverseProperty, IsFlexible and IsLeftAutomorphicLoop )</Code>
+<Br/><Code>( HasAntiautomorphicInverseProperty, IsFlexible and IsRightAutomorphicLoop )</Code>
+<Br/><Code>( IsMoufangLoop, IsAutomorphicLoop and IsLeftAlternative )</Code>
+<Br/><Code>( IsMoufangLoop, IsAutomorphicLoop and IsRightAlternative )</Code>
+<Br/><Code>( IsMoufangLoop, IsAutomorphicLoop and HasLeftInverseProperty )</Code>
+<Br/><Code>( IsMoufangLoop, IsAutomorphicLoop and HasRightInverseProperty )</Code>
+<Br/><Code>( IsMoufangLoop, IsAutomorphicLoop and HasWeakInverseProperty )</Code>
+<Br/><Code>( IsMiddleAutomorphicLoop, IsCommutative )</Code>
+<Br/><Code>( IsLeftAutomorphicLoop, IsLeftBruckLoop )</Code>
+<Br/><Code>( IsLeftAutomorphicLoop, IsLCCLoop )</Code>
+<Br/><Code>( IsRightAutomorphicLoop, IsRightBruckLoop )</Code>
+<Br/><Code>( IsRightAutomorphicLoop, IsRCCLoop )</Code>
+<Br/><Code>( IsAutomorphicLoop, IsCommutative and IsMoufangLoop )</Code>
+<Br/><Code>( IsAutomorphicLoop, IsLeftAutomorphicLoop and IsMiddleAutomorphicLoop )</Code>
+<Br/><Code>( IsAutomorphicLoop, IsRightAutomorphicLoop and IsMiddleAutomorphicLoop )</Code>
+<Br/><Code>( IsAutomorphicLoop, IsAssociative )</Code>
+
+</Appendix>
