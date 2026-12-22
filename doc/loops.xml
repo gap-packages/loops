@@ -359,7 +359,7 @@ Let <M>X=\{x_1,\dots,x_n\}</M> be a set and <M>\cdot</M> a binary operation on <
 <ManSection>
 <Oper Name="CanonicalCayleyTable" Arg="T"/>
 <Returns>Canonical Cayley table constructed from Cayley table <Arg>T</Arg> by replacing entries <M>x_i</M> with <M>i</M>.</Returns>
-<Description>A Cayley table is said to be <Index Subkey="canonical">Cayley table</Index><Emph>canonical</Emph> if it is based on elements <M>1</M>, <M>\dots</M>, <M>n</M>. Although we do not assume that every quasigroup table is canonical, it is often desirable to present quasigroup tables in canonical way.</Description>
+<Description>A Cayley table is said to be <Index Subkey="canonical">Cayley table</Index><Emph>canonical</Emph> if it is based on elements <M>1</M>, <M>\dots</M>, <M>n</M>. Although we do not assume that every quasigroup table is canonical, it is often desirable to present quasigroup tables in a canonical way.</Description>
 </ManSection>
 
 <ManSection>
@@ -385,7 +385,7 @@ Let <M>X=\{x_1,\dots,x_n\}</M> be a set and <M>\cdot</M> a binary operation on <
 <Oper Name="QuasigroupByCayleyTable" Arg="T"/>
 <Oper Name="LoopByCayleyTable" Arg="T"/>
 <Returns>The quasigroup (resp. loop) with quasigroup table (resp. loop table) <Arg>T</Arg>.</Returns>
-<Description>Since <Code>CanonicalCayleyTable</Code> is called within the above operation, the resulting quasigroup will have Cayley table with distinct entries <M>1</M>, <M>\dots</M>, <M>n</M>.
+<Description>Since <Code>CanonicalCayleyTable</Code> is called within the above operation, the resulting quasigroup will have a Cayley table with distinct entries <M>1</M>, <M>\dots</M>, <M>n</M>.
 </Description>
 </ManSection>
 
@@ -419,7 +419,7 @@ Typing a large multiplication table manually is tedious and error-prone. We have
         <Item>construct the multiplication table by assigning numerical values <M>1</M>, <M>\dots</M>, <M>n</M> to chunks, depending on their position among distinct chunks.</Item>
 </List>
 
-<P/>The following examples clarify the algorithm and document its versatility. All examples are of the form <M>F+D\Longrightarrow T</M>, meaning that an input file containing <M>F</M> together with the deletion string <M>D</M> produce multiplication table <M>T</M>.
+<P/>The following examples clarify the algorithm and document its versatility. All examples are of the form <M>F+D\Longrightarrow T</M>, meaning that an input file containing <M>F</M> together with the deletion string <M>D</M> produces multiplication table <M>T</M>.
 
 <Br/><P/><B>Example:</B> Data does not have to be arranged into an array of any kind.
 <Display>
@@ -652,7 +652,7 @@ An algorithm is said to select a latin square of order <M>n</M> <Emph>at random<
 <ManSection>
 <Oper Name="PrincipalLoopIsotope" Arg="M, f, g"/>
 
-<Returns>An isomorphic copy of the principal isotope <M>(</M><Arg>M</Arg>,<M>\circ)</M> via the transposition <M>(1</M>,<Arg>f</Arg><M>\cdot</M><Arg>g</Arg><M>)</M>. An isomorphic copy is returned rather than <M>(</M><Arg>M</Arg>,<M>\circ)</M> because in &LOOPS; all loops have to have neutral element labeled as <M>1</M>.</Returns>
+<Returns>An isomorphic copy of the principal isotope <M>(</M><Arg>M</Arg>,<M>\circ)</M> via the transposition <M>(1</M>,<Arg>f</Arg><M>\cdot</M><Arg>g</Arg><M>)</M>. An isomorphic copy is returned rather than <M>(</M><Arg>M</Arg>,<M>\circ)</M> because in &LOOPS; all loops have to have a neutral element labeled as <M>1</M>.</Returns>
 
 <Description>Given a quasigroup <M>M</M> and two of its elements <M>f</M>, <M>g</M>, the principal loop isotope <M>x\circ y = R_g^{-1}(x)\cdot L_f^{-1}(y)</M> turns <M>(M,\circ)</M> into a loop with neutral element <M>f\cdot g</M> (see Section <Ref Sect="Sec:HomomorphismsAndHomotopisms"/>).</Description>
 </ManSection>
@@ -660,7 +660,7 @@ An algorithm is said to select a latin square of order <M>n</M> <Emph>at random<
 <ManSection>
 
 <Oper Name="IntoLoop" Arg="M"/>
-<Returns>If <Arg>M</Arg> is a declared magma that happens to be a quasigroup (but not necessarily a loop!), a loop is returned as follows: If <Arg>M</Arg> is already declared as a loop, <Arg>M</Arg> is returned. Else, if <Arg>M</Arg> possesses a neutral element <M>e</M> and if <M>f</M> is the first element of <Arg>M</Arg>, then an isomorphic copy of <Arg>M</Arg> via the transposition <M>(e,f)</M> is returned. If <Arg>M</Arg> does not posses a neutral element, <Code>PrincipalLoopIsotope(<Arg>M</Arg>, <Arg>M.1</Arg>, <Arg>M.1</Arg>)</Code> is returned.<Br/></Returns>
+<Returns>If <Arg>M</Arg> is a declared magma that happens to be a quasigroup (but not necessarily a loop!), a loop is returned as follows: If <Arg>M</Arg> is already declared as a loop, <Arg>M</Arg> is returned. Else, if <Arg>M</Arg> possesses a neutral element <M>e</M> and if <M>f</M> is the first element of <Arg>M</Arg>, then an isomorphic copy of <Arg>M</Arg> via the transposition <M>(e,f)</M> is returned. If <Arg>M</Arg> does not possess a neutral element, <Code>PrincipalLoopIsotope(<Arg>M</Arg>, <Arg>M.1</Arg>, <Arg>M.1</Arg>)</Code> is returned.<Br/></Returns>
 </ManSection>
 
 <P/><B>Remark:</B> One could obtain a loop from a declared magma <Arg>M</Arg> in yet another way, by normalizing the Cayley table of <Arg>M</Arg>. The three approaches can result in nonisomorphic loops in general.
@@ -1220,7 +1220,7 @@ See Section <Ref Sect="Sec:NilpotenceAndSolvability"/> for the relevant definiti
 
 <Section Label="Sec:SolvabilityEtc"> <Heading>Solvability, Derived Series and Frattini Subloop</Heading>
 
-See Section <Ref Sect="Sec:NilpotenceAndSolvability"/> for definitions of solvability an derived subloop.
+See Section <Ref Sect="Sec:NilpotenceAndSolvability"/> for definitions of solvability and derived subloop.
 
 <ManSection>
 <Prop Name="IsSolvable" Arg="Q"/>
@@ -1278,7 +1278,7 @@ See Section <Ref Sect="Sec:NilpotenceAndSolvability"/> for definitions of solvab
 
 <ManSection>
 <Attr Name="AutomorphismGroup" Arg="Q"/>
-<Returns>The automorphism group of a loop or quasigroups <Arg>Q</Arg>, with the same convention on permutations as in <Code>IsomorphismQuasigroups</Code>.<Br/></Returns>
+<Returns>The automorphism group of a loop or quasigroup <Arg>Q</Arg>, with the same convention on permutations as in <Code>IsomorphismQuasigroups</Code>.<Br/></Returns>
 </ManSection>
 
 <P/><B>Remark:</B> Since two isomorphisms differ by an automorphism, all isomorphisms from <Arg>Q</Arg> to <Arg>L</Arg> can be obtained by a combination of <Code>IsomorphismLoops(<Arg>Q</Arg>,<Arg>L</Arg>)</Code> (or  <Code>IsomorphismQuasigroups(<Arg>Q</Arg>,<Arg>L</Arg>)</Code>) and <Code>AutomorphismGroup(<Arg>L</Arg>)</Code>.
@@ -1327,7 +1327,7 @@ have identical discriminators, they may or may not be isomorphic.
 
 <Section Label="Sec:Isotopism"> <Heading>Isotopisms</Heading>
 
-At the moment, &LOOPS; contains only slow methods for testing if two loops are isotopic. The method works as follows: It is well known that if a loop <M>K</M> is isotopic to a loop <M>L</M> then there exist a principal loop isotope <M>P</M> of <M>K</M> such that <M>P</M> is isomorphic to <M>L</M>. The algorithm first finds all principal isotopes of <M>K</M>, then filters them up to isomorphism, and then checks if any of them is isomorphic to <M>L</M>. This is rather slow already for small orders.
+At the moment, &LOOPS; contains only slow methods for testing if two loops are isotopic. The method works as follows: It is well known that if a loop <M>K</M> is isotopic to a loop <M>L</M> then there exists a principal loop isotope <M>P</M> of <M>K</M> such that <M>P</M> is isomorphic to <M>L</M>. The algorithm first finds all principal isotopes of <M>K</M>, then filters them up to isomorphism, and then checks if any of them is isomorphic to <M>L</M>. This is rather slow already for small orders.
 
 <ManSection>
 <Oper Name="IsotopismLoops" Arg="K, L"/>
@@ -1465,7 +1465,7 @@ For an element <M>x</M> of a loop <M>Q</M>, the <Emph>left inverse</Emph><Index 
 <Prop Name="IsDistributive" Arg="Q"/>
 <Returns><Code>true</Code> if <Arg>Q</Arg> is a left distributive quasigroup, resp. a right distributive quasigroup, resp. a distributive quasigroup.</Returns>
 <Description>A quasigroup is <Emph>left distributive</Emph><Index Subkey="left distributive">quasigroup</Index><Index Subkey="left">distributive quasigroup</Index> if it satisfies <M>x(yz) = (xy)(xz)</M>, <Emph>right distributive</Emph><Index Subkey="right distributive">quasigroup</Index><Index Subkey="right">distributive quasigroup</Index> if it satisfies <M>(xy)z = (xz)(yz)</M>, and <Emph>distributive</Emph><Index Subkey="distributive">quasigroup</Index><Index>distributive quasigroup</Index> if it is both left distributive and right distributive.
-<P/><B>Remark:</B> In order to be compatible with &GAP;s terminology, we also support the synonyms <Code>IsLDistributive</Code> and <Code>IsRDistributive</Code> of <Code>IsLeftDistributive</Code> and <Code>IsRightDistributive</Code>, respectively.</Description>
+<P/><B>Remark:</B> In order to be compatible with &GAP;'s terminology, we also support the synonyms <Code>IsLDistributive</Code> and <Code>IsRDistributive</Code> of <Code>IsLeftDistributive</Code> and <Code>IsRightDistributive</Code>, respectively.</Description>
 </ManSection>
 
 <ManSection>
@@ -1489,7 +1489,7 @@ Following <Cite Key="Fe"/> and <Cite Key="PhiVoj"/>, a variety of loops is said 
         <Item><Emph>left alternative loops</Emph><Index Subkey="left">alternative loop</Index><Index Subkey="left alternative">loop</Index> defined by <M>x(xy) = (xx)y</M>,</Item>
         <Item><Emph>right alternative loops</Emph><Index Subkey="right">alternative loop</Index><Index Subkey="right alternative">loop</Index> defined by <M>x(yy) = (xy)y</M>,</Item>
         <Item><Emph>left nuclear square loops</Emph><Index Subkey="left">nuclear square loop</Index><Index Subkey="left nuclear square">loop</Index> defined by <M>(xx)(yz) = ((xx)y)z</M>,</Item>
-        <Item><Emph>middle nuclear square loops</Emph><Index Subkey="middle">nuclear square loop</Index><Index Subkey="middle nuclear square">loop</Index>defined by <M>x((yy)z) = (x(yy))z</M>,</Item>
+        <Item><Emph>middle nuclear square loops</Emph><Index Subkey="middle">nuclear square loop</Index><Index Subkey="middle nuclear square">loop</Index> defined by <M>x((yy)z) = (x(yy))z</M>,</Item>
         <Item><Emph>right nuclear square loops</Emph><Index Subkey="right">nuclear square loop</Index><Index Subkey="right nuclear square">loop</Index> defined by <M>x(y(zz)) = (xy)(zz)</M>,</Item>
         <Item><Emph>flexible loops</Emph><Index>flexible loop</Index><Index Subkey="flexible">loop</Index> defined by   <M>x(yx) = (xy)x</M>,</Item>
         <Item><Emph>left Bol loops</Emph><Index Subkey="left">Bol loop</Index><Index Subkey="left Bol">loop</Index> defined by <M>x(y(xz)) = (x(yx))z</M>, always left alternative,</Item>
@@ -2071,7 +2071,7 @@ The following table summarizes the number of right conjugacy closed loops of a g
         <Item>Case <M>m = 3</M>: Define multiplication on <M>\mathbb{Z}_p \times \mathbb{Z}_p</M> by <M>(x,a)(y,b) = (x+y, a+b+x^2y )</M>.</Item>
 </List>
 
-<P/>Moreover, Wilson <Cite Key="Wi"/> constructed a nonassociative conjugacy closed loop of order <M>2p</M> for every odd prime <M>p</M>, and Kunen <Cite Key="Kun"/> showed that there are no other nonassociative conjugacy closed oops of this order. Here is the relevant multiplication formula on <M>\mathbb{Z}_2 \times \mathbb{Z}_p</M>: <M>(0,m)(0,n) = ( 0, m + n )</M>, <M>(0,m)(1,n) = ( 1, -m + n )</M>, <M>(1,m)(0,n) = ( 1, m + n)</M>, <M>(1,m)(1,n) = ( 0, 1 - m + n )</M>.
+<P/>Moreover, Wilson <Cite Key="Wi"/> constructed a nonassociative conjugacy closed loop of order <M>2p</M> for every odd prime <M>p</M>, and Kunen <Cite Key="Kun"/> showed that there are no other nonassociative conjugacy closed loops of this order. Here is the relevant multiplication formula on <M>\mathbb{Z}_2 \times \mathbb{Z}_p</M>: <M>(0,m)(0,n) = ( 0, m + n )</M>, <M>(0,m)(1,n) = ( 1, -m + n )</M>, <M>(1,m)(0,n) = ( 1, m + n)</M>, <M>(1,m)(1,n) = ( 0, 1 - m + n )</M>.
 
 <ManSection>
 <Heading>CCLoop and ConjugacyClosedLoop</Heading>
@@ -2133,7 +2133,7 @@ are 2623755 nilpotent loops of order 12, and 123794003928541545927226368 nilpote
 
 The library named <Emph>automorphic</Emph> contains all nonassociative automorphic loops of order less than 16 up to isomorphism (there is 1 such loop of order 6, 7 of order 8, 3 of order 10, 2 of order 12, 5 of order 14, and 2 of order 15) and all commutative automorphic loops of order 3, 9, 27 and 81 (there are 1, 2, 7 and 72 such loops).
 
-<P/>It turns out that commutative automorphic loops of order 3, 9, 27 and 81 (but not 243) are in one-to-on correspondence with left Bruck loops of the respective orders, see <Cite Key="Greer"/>, <Cite Key="StuhlVojtechovsky"/>. Only the left Bruck loops are stored in the library.
+<P/>It turns out that commutative automorphic loops of order 3, 9, 27 and 81 (but not 243) are in one-to-one correspondence with left Bruck loops of the respective orders, see <Cite Key="Greer"/>, <Cite Key="StuhlVojtechovsky"/>. Only the left Bruck loops are stored in the library.
 
 <ManSection>
 <Func Name="AutomorphicLoop" Arg="n, m"/>
@@ -2195,7 +2195,7 @@ Below is a list of all relevant files forming the &LOOPS; package. Some technica
 <Br/><File>PackageInfo.g</File> (loading info for GAP 4.4)
 <Br/><File>read.g</File> (implementations)
 <Br/><File>data/automorphic.tbl</File> (library of automorphic loops)
-<Br/><File>data/automorphic/*.*</File> (addition files for the library of automorphic loops)
+<Br/><File>data/automorphic/*.*</File> (additional files for the library of automorphic loops)
 <Br/><File>data/cc.tbl</File> (library of conjugacy closed loops)
 <Br/><File>data/code.tbl</File> (library of code loops)
 <Br/><File>data/interesting.tbl</File> (library of interesting loops)
