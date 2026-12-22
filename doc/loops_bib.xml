@@ -22,6 +22,7 @@
   <mrnumber>0107674 (21 #6397)</mrnumber>
   <mrclass>20.00</mrclass>
   <mrreviewer>H. Minc</mrreviewer>
+  <doi>10.2307/2033658</doi>
   <other type="fjournal">Proceedings of the American Mathematical
       Society</other>
 </article></entry>
@@ -74,6 +75,7 @@
   <mrnumber>0076779</mrnumber>
   <mrclass>20.0X</mrclass>
   <mrreviewer>R. Moufang</mrreviewer>
+  <doi>10.2307/1969612</doi>
   <other type="fjournal">Annals of Mathematics. Second Series</other>
 </article></entry>
 <entry id="ChPfSm"><book>
@@ -125,6 +127,7 @@
   <mrnumber>2153496 (2006b:20095)</mrnumber>
   <mrclass>20N05</mrclass>
   <mrreviewer>Huberta Lausch</mrreviewer>
+  <doi>10.1007/BF03323028</doi>
   <other type="fjournal">Results in Mathematics. Resultate der
       Mathematik</other>
 </article></entry>
@@ -203,6 +206,7 @@
   <mrnumber>0262409 (41 #7017)</mrnumber>
   <mrclass>20.95</mrclass>
   <mrreviewer>D. A. Robinson</mrreviewer>
+  <doi>10.5486/PMD.1969.16.1-4.26</doi>
   <other type="fjournal">Publicationes Mathematicae Debrecen</other>
 </article></entry>
 <entry id="Go"><book>
@@ -379,7 +383,8 @@
       order , Multiplication group, Nucleus, Dihedral group, Twisted subgroup,
       Eigenvalue of a circulant matrix, Quadratic field extension</keywords>
   <url>https://www.sciencedirect.com/science/article/pii/S0021869316304537</url>
-  <other type="doi">https://doi.org/10.1016/j.jalgebra.2016.11.023</other>
+  <doi>10.1016/j.jalgebra.2016.11.023</doi>
+  <other type="doi">10.1016/j.jalgebra.2016.11.023</other>
   <other type="printedkey">KNV15</other>
 </article></entry>
 <entry id="Kun"><article>
@@ -428,7 +433,7 @@
     <name><first>G. Eric</first><last>Moorhouse</last></name>
   </author>  
   <title>Bol loops of small order</title>
-  <note>https://www.uwyo.edu/moorhouse/pub/bol/</note>
+  <note>https://ericmoorhouse.org/pub/bol/</note>
 </unpublished></entry>
 <entry id="Na"><article>
   <author>

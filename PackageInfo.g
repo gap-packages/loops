@@ -26,7 +26,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "petr@math.du.edu",
-    WWWHome       := "http://www.math.du.edu/~petr/",
+    WWWHome       := "https://www.cs.du.edu/~petr/",
     PostalAddress := Concatenation( [
                        "Department of Mathematics, University of Denver\n",
                        "2280 S. Vine Street\n",
